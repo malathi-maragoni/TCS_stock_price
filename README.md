@@ -2,6 +2,6 @@ git clone https://github.com/malathi-maragoni/TCS_stock_price
 
 cd TCS_stock_price
 
-pip install streamlit ta matplotlib pandas
+pip install -r requirements.txt
 
 streamlit run app.py
